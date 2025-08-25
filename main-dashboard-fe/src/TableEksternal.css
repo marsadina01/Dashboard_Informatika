@@ -1,0 +1,48 @@
+/* Header Tabel */
+.table thead th {
+    background: linear-gradient(90deg, #007bff, #007bff); /* Ubah warna latar belakang */
+    color: white;
+    border-bottom: 2px solid #dee2e6;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center; /* Teks rata tengah */
+    padding: 15px; /* Sesuaikan padding agar lebih besar */
+}
+
+.card-header {
+    background: linear-gradient(90deg, #007bff, #007bff);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Efek Hover dan Warna Baris Bergantian */
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa; /* Ubah warna latar belakang hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f2f2f2; /* Ubah warna latar belakang baris ganjil */
+}
+
+/* Pagination Styling */
+.d-flex {
+    justify-content: space-between;
+}
+
+.p-3 {
+    padding: 1rem !important;
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+/* Tambahan Efek Premium */
+.table th, .table td {
+    white-space: nowrap; /* Mencegah pemotongan teks */
+    padding: 15px; /* Padding lebih besar */
+    vertical-align: middle; /* Tengah secara vertikal */
+    font-size: 17px; /* Ukuran font yang lebih besar */
+}
